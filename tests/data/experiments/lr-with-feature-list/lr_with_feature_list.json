@@ -9,6 +9,6 @@
     "features": ["FEATURE1", "FEATURE2", "FEATURE3", "FEATURE4", "FEATURE5", "FEATURE6"],
     "trim_min": 1,
     "model": "LinearRegression",
-    "experiment_id": "lr",
+    "experiment_id": "lr_with_feature_list",
     "description": "Using all features with an LinearRegression model."
 }

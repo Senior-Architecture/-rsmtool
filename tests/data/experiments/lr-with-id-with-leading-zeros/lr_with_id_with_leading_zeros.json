@@ -10,7 +10,7 @@
     "features": "features.csv",
     "trim_min": 1,
     "test_file": "../../files/test_with_candidate_id_with_leading_zeros.csv",
-    "experiment_id": "lr_subgroups",
+    "experiment_id": "lr_with_id_with_leading_zeros",
     "model": "LinearRegression",
     "candidate_column": "CANDIDATE_ID"
 }

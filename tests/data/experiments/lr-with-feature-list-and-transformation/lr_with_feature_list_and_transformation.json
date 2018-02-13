@@ -6,10 +6,10 @@
     "train_label_column": "score",
     "test_file": "../../files/test.csv",
     "trim_max": 6,
-    "features": "features.csv",
+    "features": ["FEATURE1", "FEATURE2", "FEATURE3", "FEATURE4", "FEATURE5", "FEATURE6"],
+    "select_transformations": true,
     "trim_min": 1,
     "model": "LinearRegression",
-    "use_thumbnails": true,
-    "experiment_id": "lr",
+    "experiment_id": "lr_with_feature_list_and_transformation",
     "description": "Using all features with an LinearRegression model."
 }

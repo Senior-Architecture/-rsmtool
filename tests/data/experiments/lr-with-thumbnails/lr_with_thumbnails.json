@@ -8,8 +8,8 @@
     "trim_max": 6,
     "features": "features.csv",
     "trim_min": 1,
-    "file_format": "tsv",
     "model": "LinearRegression",
-    "experiment_id": "lr",
-    "description": "Using all features with an LinearRegression model, and saving output as XLSX."
+    "use_thumbnails": true,
+    "experiment_id": "lr_with_thumbnails",
+    "description": "Using all features with an LinearRegression model."
 }

@@ -10,6 +10,6 @@
     "features": "features.csv",
     "trim_min": 1,
     "test_file": "../../files/test_with_numeric_subgroup.csv",
-    "experiment_id": "lr_subgroups",
+    "experiment_id": "lr_with_numeric_subgroup",
     "model": "LinearRegression"
 }

@@ -11,6 +11,6 @@
     "trim_min": 1,
     "use_thumbnails": true,
     "test_file": "../../files/test.csv",
-    "experiment_id": "lr_subgroups",
+    "experiment_id": "lr_with_thumbnails_subgroups",
     "model": "LinearRegression"
 }
